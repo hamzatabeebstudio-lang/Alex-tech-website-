@@ -1,0 +1,16 @@
+h1{color: gold; font-size:60px; text-align: center; span{color:green; font-size:20px;} } 
+body{background-color: navy;}
+h2{color:gold; text-align: center; font-size:30px;}
+p{color:white; font-size:18px;}
+.menu{display:flex; justify-content: center; gap:10px; flex-wrap:wrap;} a{color:gold; background-color:green; padding: 10px; text-decoration: none;} a:hover {background-color:gold; color:navy}
+a{border-radius:10px;} 
+.menu a{font-size:25px;}
+li{color:white;}
+a{color:gold; background-color:green; padding:10px; text-decoration: none; margin:15px; display:inline-block;}
+a:hover{background-color:gold; color:navy}
+footer{color:white; text-align:center; padding:15px;}
+@media (max-width: 600px) {h1 {font-size: 35px;}
+#home{border:2px solid gold; padding:10px0px; border-radius:12px; margine:15px; background-color:gold; color:navy}
+.youtube{background-color:red;}
+a[href^="mailto"]{background-color:brown}
+p
